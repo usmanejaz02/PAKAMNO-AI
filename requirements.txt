@@ -1,0 +1,5 @@
+streamlit>=1.35.0
+requests>=2.31.0
+pypdf>=4.2.0
+ddgs>=9.0.0
+pywebview>=5.0

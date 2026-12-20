@@ -1,0 +1,13 @@
+PAKAMNO AI Desktop - Motion UI Update
+
+1. Extract this ZIP.
+2. Open the extracted folder.
+3. Open PowerShell in this folder.
+4. Install dependencies:
+   pip install -r requirements.txt
+5. Start the app:
+   python desktop_launcher.py
+
+The interface now includes subtle entrance, message, hover, and focus animations.
+The current AI backend still uses Ollama. LM Studio connection is a separate next step.
+If the desktop window package is unavailable, the app opens in your browser.

@@ -1,0 +1,11 @@
+PAKAMNO AI Desktop - UI Motion Update
+
+This update adds subtle CSS animations and transitions to the existing Streamlit interface:
+- Smooth app and welcome-card entrance
+- Small brand-mark entrance animation
+- Chat message fade/slide-in
+- Hover lift and soft shadow on buttons
+- Smooth focus state on the message input
+- Reduced-motion accessibility support
+
+These are interface animations only. They do not add AI capabilities or change the local model connection.
